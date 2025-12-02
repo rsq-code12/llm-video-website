@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+.cache/
+
+# Env files
+.env
+.env.*
+
+# Tooling
+.turbo/
+.idea/
+.vscode/
+coverage/
+
+# Vite/Tailwind specific
+*.tsbuildinfo
+
