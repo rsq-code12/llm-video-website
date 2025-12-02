@@ -11,7 +11,6 @@ import {
   Smartphone,
   Globe,
   Users,
-  MousePointer2,
   TrendingUp,
   MessageSquare,
   PlayCircle,
